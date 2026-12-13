@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-13T21:45:08.595Z",
+  "ledgers": 1,
+  "anchor": "2a27e26d7771365831380ef00b0499f6a7b4d24cb37af97f024f07c746e0240b",
+  "heads": [
+    {
+      "ledgerId": "d474cde885633064c41d0a0e309e2bd351ae758a300591e5bfe015c21b16fa4a",
+      "seq": 44,
+      "headHash": "c58e606ce73e607ee5835e90eb1cd55f5b536ce3a609c868849f555c8a5a02ed"
+    }
+  ]
+}
